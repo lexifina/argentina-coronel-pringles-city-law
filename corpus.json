@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/coronel-pringles/acts",
+ "path": "argentina/buenos-aires/coronel-pringles/acts",
+ "acts": 203,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Coronel Pringles (SIBOM)",
+ "name": "Coronel Pringles",
+ "code": "AR-B-CORONEL-PRINGLES",
+ "language": "es",
+ "coverage": "203 acts, 203 dated versions from 2017-07-16 to 2026-10-01; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-07-16",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Coronel Pringles (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
